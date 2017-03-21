@@ -1,3 +1,4 @@
+pic
 *Burndownchart*
 |Day|Sprint|Date|Add|Done/Archived|Remain|
 |1|1|14 Mar 2017||||
