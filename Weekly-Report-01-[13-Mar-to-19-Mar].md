@@ -10,13 +10,14 @@ The duties for each team member are as follows.
 
 ***
 Ms.Nutchaya 
-* draw a draft activity diagram
+* draw a draft activity diagram- commit 05cacc2
 ***
 Mr.Kasarn
-* draw a draft sequence diagram
+* draw a draft sequence diagram- commit 85d5dab
+* edit sequence diagram commit 4a6a559
 ***
 Mr.Krissada 
 * draw a draft class diagram
-* draft java code for the problem
+* draft java code for the problem commit d0e7d57
 ***
 
