@@ -1,16 +1,18 @@
 pic
 *Burndownchart*
 |Day|Sprint|Date|Add|Done/Archived|Remain|
-|1|1|14 Mar 2017||||
-|2|1|15 Mar 2017||||
-|3|1|16 Mar 2017||||
-|4|1|17 Mar 2017||||
-|5|1|18 Mar 2017||||
-|6|1|19 Mar 2017||||
+|1|1|13 Mar 2017||||
+|2|1|14 Mar 2017||||
+|3|1|15 Mar 2017||||
+|4|1|16 Mar 2017||||
+|5|1|17 Mar 2017||||
+|6|1|18 Mar 2017||||
+|7|1|19 Mar 2017||||
 
 
 *Activities*
 |Backlog Card|Date|Action|By|
+||13 Mar 2017|||
 ||14 Mar 2017|||
 ||15 Mar 2017|||
 ||16 Mar 2017|||
