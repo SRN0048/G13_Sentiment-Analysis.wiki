@@ -14,10 +14,10 @@ Ms.Nutchaya
 ***
 Mr.Kasarn
 * draw a draft sequence diagram- commit 85d5dab
-* edit sequence diagram commit 4a6a559
+* edit sequence diagram- commit 4a6a559
 ***
 Mr.Krissada 
 * draw a draft class diagram
-* draft java code for the problem commit d0e7d57
+* draft java code for the problem- commit d0e7d57
 ***
 
