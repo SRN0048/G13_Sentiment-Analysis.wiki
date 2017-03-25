@@ -2,21 +2,26 @@ image
 
 *Burndownchart*
 |Day|Sprint|Date|Add|Done/Archived|Remain|
-|1|2|20 Mar 2017||||
-|2|2|21 Mar 2017||||
-|3|2|22 Mar 2017||||
-|4|2|23 Mar 2017||||
-|5|2|24 Mar 2017||||
+|1|2|20 Mar 2017|0|0|0|
+|2|2|21 Mar 2017|0|0|0|
+|3|2|22 Mar 2017|4|0|4|
+|4|2|23 Mar 2017|0|0|4|
+|5|2|24 Mar 2017|0|||
 |6|2|25 Mar 2017||||
 |7|2|26 Mar 2017||||
 
 
 *Activities*
 |Backlog Card|Date|Action|By|
-||20 Mar 2017|||
-||21 Mar 2017|||
-||22 Mar 2017|||
-||23 Mar 2017|||
+|-|20 Mar 2017|-|-|
+|-|21 Mar 2017|-|-|
+|Activity diagram|22 Mar 2017|Created in Backlog|Ms.Nutchaya|
+|Sequence diagram|22 Mar 2017|Created in Backlog|Mr.Kasarn|
+|Class diagram|22 Mar 2017|Created in Backlog|Mr.Krissada|
+|Use case diagram|22 Mar 2017|Created in Backlog|Mr.Kasarn|
+|Activity diagram|23 Mar 2017|Moved to Doing|Ms.Nutchaya|
+|Sequence diagram|23 Mar 2017|Moved to Doing|Mr.Kasarn|
+|Class diagram|23 Mar 2017|Moved to Doing|Mr.Krissada|
 ||24 Mar 2017|||
 ||25 Mar 2017|||
 ||26 Mar 2017|||
