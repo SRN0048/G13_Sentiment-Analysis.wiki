@@ -26,5 +26,5 @@ image
 |Activity diagram|25 Mar 2017|Moved to Done|Ms.Nutchaya|
 |Sequence diagram|26 Mar 2017|Moved to Done|Mr.Kasarn|
 |Class diagram|26 Mar 2017|Moved to Done|Mr.Krissada|
-
+|Use case diagram|26 Mar 2017|Moved to Done|All|
 
