@@ -1,17 +1,21 @@
 ###  Weekly Report02
-This week, we....
+Tasks done this week:
 
 ***
 Ms.Nutchaya 
-* A
-* B
+* Uploaded Use case diagram
+* Edited Activity Diagram to fit the program functionality
+* Committed Updated class diagram
+* Draw Burn-down Chart for Week 2
 ***
 Mr.Kasarn
-* C
-* D
+* Fixed the Sequence Diagram
+* Committed the updated Sequence Diagram
+* Updated Weekly Backlog information
 ***
 Mr.Krissada 
-* E
-* F
+* Edited Class Diagram to latest version
+* Committed Class Diagram
+* Updated Wiki tasks for Week 2
 ***
 
