@@ -22,6 +22,9 @@ image
 |Activity diagram|23 Mar 2017|Moved to Doing|Ms.Nutchaya|
 |Sequence diagram|23 Mar 2017|Moved to Doing|Mr.Kasarn|
 |Class diagram|23 Mar 2017|Moved to Doing|Mr.Krissada|
-||24 Mar 2017|||
-||25 Mar 2017|||
-||26 Mar 2017|||
+|API document|24 Mar 2017|Created in Backlog|Mr.Kasarn|
+|Activity diagram|25 Mar 2017|Moved to Done|Ms.Nutchaya|
+|Sequence diagram|26 Mar 2017|Moved to Done|Mr.Kasarn|
+|Class diagram|26 Mar 2017|Moved to Done|Mr.Krissada|
+
+
