@@ -1,3 +1,8 @@
+![](https://github.com/SRN0048/G13_Sentiment-Analysis/blob/master/17496361_1460012867356173_1005352414_n.png)
+
+
+-----
+
 ###  Weekly Report 2
 Tasks done this week:
 
