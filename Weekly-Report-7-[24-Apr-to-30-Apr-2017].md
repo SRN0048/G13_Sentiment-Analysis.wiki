@@ -1,3 +1,8 @@
+![](https://github.com/SRN0048/G13_Sentiment-Analysis/blob/master/s7.PNG)
+
+-----
+
+
 Complete all the class and test the result(FirstTry).
 
 Tasks done this week:
