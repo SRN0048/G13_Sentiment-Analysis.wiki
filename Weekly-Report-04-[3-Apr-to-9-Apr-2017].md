@@ -1,0 +1,1 @@
+This week, we revised the concept of the project and talk about how should the algorithm can be implemented. 
